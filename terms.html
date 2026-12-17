@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Terms &amp; Community Rules — Olympia Bill Beacon</title>
+<meta name="description" content="Terms of use and community rules for Olympia Bill Beacon, an unofficial Washington State Legislature bill-tracking app.">
+<style>
+  /* Olympia Bill Beacon legal pages — Night Green identity, accessibility
+     design-ins: rem type (200% scaling works), 44px minimum touch targets,
+     visible focus rings, dark-mode support, no user-scalable=no. */
+  :root {
+    --night-green: #0b3d2e;
+    --spotlight-blue: #0038a8;
+    --spotlight-orange: #f47d30;
+    --ink: #17211c;
+    --paper: #ffffff;
+    --muted: #44554c;
+    --border: #c9d4cd;
+    --surface: #f2f6f3;
+    --link: #0038a8;
+    --focus: #0038a8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #eef4f0;
+      --paper: #101613;
+      --muted: #b9c8bf;
+      --border: #33463b;
+      --surface: #182019;
+      --link: #9db9ff;
+      --focus: #9db9ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 100%; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 1rem;
+    line-height: 1.55;
+    background: var(--paper);
+    color: var(--ink);
+  }
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--night-green);
+    color: #ffffff;
+    padding: 0.75rem 1rem;
+    min-height: 44px;
+  }
+  .skip-link:focus { left: 0; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  header.site-header {
+    background: var(--night-green);
+    color: #ffffff;
+    padding: 1.25rem 1rem 1rem;
+    border-bottom: 6px solid var(--spotlight-orange);
+  }
+  .header-inner, main, footer .footer-inner { max-width: 46rem; margin: 0 auto; }
+  .app-name {
+    margin: 0;
+    font-size: 0.875rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+  header.site-header h1 { margin: 0.25rem 0 0.5rem; font-size: 1.75rem; line-height: 1.2; }
+  .updated { margin: 0; font-size: 0.9375rem; }
+  nav.legal-nav { margin-top: 1rem; }
+  nav.legal-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  nav.legal-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0.625rem 1rem;
+    border: 2px solid #ffffff;
+    border-radius: 999px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  nav.legal-nav a[aria-current="page"] { background: #ffffff; color: var(--night-green); }
+  nav.legal-nav a:hover { text-decoration: underline; }
+  main { padding: 1.25rem 1rem 2rem; }
+  h2 { font-size: 1.25rem; line-height: 1.3; margin: 2rem 0 0.5rem; }
+  h3 { font-size: 1.0625rem; line-height: 1.3; margin: 1.25rem 0 0.375rem; }
+  p, li { font-size: 1rem; }
+  ul, ol { padding-left: 1.5rem; }
+  li { margin-bottom: 0.375rem; }
+  a { color: var(--link); }
+  a:hover { text-decoration-thickness: 2px; }
+  .callout {
+    border-left: 6px solid var(--night-green);
+    background: var(--surface);
+    padding: 0.75rem 1rem;
+    margin: 1rem 0;
+  }
+  .callout p { margin: 0.25rem 0; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 1.25rem 1rem 2rem;
+    color: var(--muted);
+  }
+  footer nav ul { list-style: none; margin: 0 0 0.75rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  footer nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0.5rem 0.75rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none; scroll-behavior: auto; }
+  }
+  @media print {
+    nav.legal-nav, .skip-link { display: none; }
+    body { background: #ffffff; color: #000000; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <p class="app-name">Olympia Bill Beacon</p>
+    <h1>Terms &amp; Community Rules</h1>
+    <p class="updated">Last updated: December 16, 2026</p>
+    <nav class="legal-nav" aria-label="Legal pages">
+      <ul>
+        <li><a href="/privacy/">Privacy Policy</a></li>
+        <li><a href="/terms/" aria-current="page">Terms &amp; Community Rules</a></li>
+        <li><a href="/delete-account/">Delete Your Account</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+  <section aria-labelledby="agreement">
+    <h2 id="agreement">Agreement to these terms</h2>
+    <p>Olympia Bill Beacon is an unofficial app that helps Washington residents follow bills in the Washington State Legislature. It is operated by Glenn, the app&rsquo;s developer. By using the app, you agree to these Terms &amp; Community Rules and to the <a href="/privacy/">Privacy Policy</a>. If you do not agree, do not use the app.</p>
+    <p>Browsing bills, reading comments, looking up your district, listening to the podcast, and preparing a Contact draft do not require an account. Membership is optional. To join as a member and post comments, you must:</p>
+    <ul>
+      <li>affirm that you are <strong>13 or older</strong>;</li>
+      <li>accept these Terms &amp; Community Rules; and</li>
+      <li>verify an email address you control with a one-time code.</li>
+    </ul>
+    <p>The daily email digest is a <strong>separate, optional choice</strong> — joining does not turn it on, and you can turn it off at any time without affecting your membership. If these terms change, posting may require accepting the current version before you post again.</p>
+  </section>
+
+  <section aria-labelledby="unofficial">
+    <h2 id="unofficial">An unofficial app — please verify bill information</h2>
+    <div class="callout">
+      <p><strong>Olympia Bill Beacon is not affiliated with, sponsored by, or endorsed by the Washington State Legislature or the State of Washington.</strong> Bill information in the app comes from public legislative sources and may be delayed, incomplete, or contain errors. Always verify bill status, text, hearings, and deadlines at the official source, <a href="https://leg.wa.gov/">leg.wa.gov</a>, before acting on them.</p>
+    </div>
+    <p>Labels such as Spotlight, &ldquo;Glenn&rsquo;s Call,&rdquo; and any stance shown in the app are Glenn&rsquo;s editorial judgment about which bills matter and how he views them. They are opinion, not official information and not legal advice. Hearing and testimony guidance in the app is general information to help you find the official process; the Legislature&rsquo;s own rules and deadlines control.</p>
+    <p>The app never sends mail for you. Contact opens your own mail app with a draft you review, edit, and send yourself. Testimony, sign-ins, and messages you submit to the Legislature are your own submissions, are governed by the Legislature, and are generally public record.</p>
+  </section>
+
+  <section aria-labelledby="license">
+    <h2 id="license">Using the app</h2>
+    <p>We grant you a personal, non-transferable, revocable license to use the app for your own civic information and participation. You may not copy, resell, or redistribute the app itself, attempt to gain unauthorized access to accounts or backend systems, interfere with the service, or use the app in violation of law or these terms. Bill information itself is public legislative information; the app&rsquo;s selection, labels, commentary, podcast, and design are Glenn&rsquo;s work.</p>
+  </section>
+
+  <section aria-labelledby="accounts">
+    <h2 id="accounts">Member accounts</h2>
+    <ul>
+      <li><strong>One person, one membership.</strong> Use an email address you control and keep access to it secure. Sign-in uses a one-time emailed code — there is no password. Never share a verification code with anyone; we will never ask for one outside the app&rsquo;s sign-in flow.</li>
+      <li><strong>You are responsible for activity under your account,</strong> including comments posted with your display name.</li>
+      <li><strong>Display names.</strong> Your display name is public and must be unique. It may not impersonate Glenn, the app, a legislator, another member, or anyone else, and may not use reserved names (including Glenn, Olympia Bill Beacon, Admin, Moderator, HAL, and look-alike or confusable spellings of them, such as homoglyph or zero-width tricks). We may require a name change or remove an account that violates this rule.</li>
+      <li><strong>Email changes.</strong> You can change your account email through the in-app verification flow. We may send notices to both the old and new addresses to protect the account.</li>
+      <li><strong>No evasion.</strong> Do not create or use another account to evade a suspension, removal, block, rate limit, or moderation decision. Deleting an account does not erase a suspension or removal (see Moderation below).</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="comments">
+    <h2 id="comments">Comments and your content</h2>
+    <p>Comments are the only content members post in the app. Comments and display names are readable by everyone, including people without an account. Your email address is never shown with your comments.</p>
+    <ul>
+      <li><strong>You keep ownership of your comments.</strong> By posting, you grant us a non-exclusive, royalty-free license to store, display, and reproduce your comments as needed to operate the app — including showing them on bill pages, moderating them, sending moderation notices, and keeping backups.</li>
+      <li><strong>You are responsible for what you post.</strong> Post only content you have the right to post, and understand that comments are public.</li>
+      <li><strong>Comments may be held, filtered, or rate-limited.</strong> A member&rsquo;s first comment may be held for moderator review before it appears. Automated profanity filtering and posting rate limits may apply.</li>
+      <li>We may remove comments that violate these rules, and we do not guarantee that any comment will remain posted.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="rules">
+    <h2 id="rules">Community Rules</h2>
+    <p>Bill comments exist so neighbors can discuss Washington legislation. Keep them civil, honest, and on topic:</p>
+    <ol>
+      <li><strong>Stay on topic.</strong> Comments should be about the bill on whose page they appear. Off-topic posting may be removed.</li>
+      <li><strong>No spam.</strong> No repetitive posting, flooding, link spam, or unsolicited promotion.</li>
+      <li><strong>No harassment.</strong> No targeted abuse, threats, intimidation, or hate directed at a person or group. Disagree with bills and arguments, not with people&rsquo;s worth.</li>
+      <li><strong>No impersonation or deception.</strong> Do not pose as another person, an official, or the app&rsquo;s operator, and do not misrepresent who you are.</li>
+      <li><strong>Protect private information.</strong> Do not post anyone&rsquo;s private personal information (such as home addresses, phone numbers, or private email addresses), including your own email address.</li>
+      <li><strong>Nothing illegal or dangerous.</strong> No content that is unlawful, encourages violence or wrongdoing, or endangers others.</li>
+      <li><strong>Respect the process.</strong> Do not abuse reporting, blocking, or other safety tools — for example, filing false reports or coordinating reports to silence someone.</li>
+    </ol>
+    <p>These rules are enforced through the moderation system below. The moderator&rsquo;s judgment about edge cases is final within the app, subject to the appeal contact below.</p>
+  </section>
+
+  <section aria-labelledby="moderation">
+    <h2 id="moderation">Reporting, blocking, and moderation</h2>
+    <ul>
+      <li><strong>Reporting.</strong> Any member can report a comment using the reasons <strong>Spam</strong>, <strong>Harassment</strong>, <strong>Off-topic</strong>, or <strong>Other</strong>. Reports go to the moderator&rsquo;s flagged-and-held queue.</li>
+      <li><strong>Automatic hiding.</strong> When reports on a comment reach a threshold, the comment may be hidden automatically pending moderator review. Reports are weighted — reports from brand-new accounts count for less — so a small number of new accounts cannot by themselves trigger an automatic hide, and reports from suspended members are queued for review without counting toward automatic hiding.</li>
+      <li><strong>Blocking.</strong> You can block a member from their comment; their comments are then hidden from you. Blocking affects only your view and does not remove their comments for others.</li>
+      <li><strong>Moderator actions.</strong> Glenn, as the app&rsquo;s owner and moderator, may hide, restore, or delete comments; dismiss reports; hold comments for review; suspend a member&rsquo;s posting for a period (reading and following remain available during a suspension); or remove a member entirely. The comment author and the reporter receive a notice of the outcome.</li>
+      <li><strong>Removal and rejoining.</strong> A removed member may be blocked from rejoining, including with the same or a related email address. Deleting an account while suspended or removed does not lift that block.</li>
+      <li><strong>Appeals.</strong> If you believe a moderation action was a mistake, contact <a href="mailto:contact@olympiabillbeacon.com">contact@olympiabillbeacon.com</a> from your account email and explain what happened.</li>
+    </ul>
+    <p>Moderation protects the conversation; it does not mean the moderator endorses any comment that remains posted. Comments are the views of their authors.</p>
+  </section>
+
+  <section aria-labelledby="digest">
+    <h2 id="digest">Follows and the daily digest</h2>
+    <p>Following a bill is private to your account. If you separately opt in to the digest, you will receive at most one batched email per day, and only on days when a bill you follow has changed. You can turn the digest off in the app or through the unsubscribe link in a digest email at any time. Account emails — verification codes, moderation outcome notices, and account notices — are separate from the digest and are sent as needed to operate your membership.</p>
+  </section>
+
+  <section aria-labelledby="podcast-ads">
+    <h2 id="podcast-ads">Podcast and advertising</h2>
+    <p>The Podcast tab plays episodes of the Olympia Bill Beacon podcast, hosted by Buzzsprout. Podcast commentary is Glenn&rsquo;s opinion, offered for general information, not legal advice.</p>
+    <p>When advertising is enabled, a Google AdMob banner may appear on Bills-list surfaces only — never on bill detail or Contact pages, and never in Members, comments, verification, digest, moderation, Podcast, or Settings. Ads are provided by Google and its partners; the appearance of an ad is not an endorsement by Olympia Bill Beacon. Advertising data practices are described in the <a href="/privacy/">Privacy Policy</a>.</p>
+  </section>
+
+  <section aria-labelledby="termination">
+    <h2 id="termination">Ending your membership; suspension and termination</h2>
+    <ul>
+      <li>You may delete your account at any time — see <a href="/delete-account/">Delete Your Account</a>. Deletion is permanent.</li>
+      <li>We may suspend or terminate a membership, with or without notice, for violating these terms, abusing other members or the service, or creating legal or safety risk. We may also remove comments and restrict features (such as posting) without terminating the account.</li>
+      <li>If your membership ends, your license to use member features ends, but sections of these terms that by their nature should survive — including the content license for comments already displayed in backups and moderation records, disclaimers, and liability limits — continue to apply.</li>
+      <li>We may discontinue the app or any feature at any time. If membership features are discontinued, we will give reasonable notice in the app where practical.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="disclaimers">
+    <h2 id="disclaimers">Disclaimers and limits of liability</h2>
+    <p>The app and its content are provided <strong>&ldquo;as is&rdquo; and &ldquo;as available,&rdquo;</strong> without warranties of any kind, express or implied, including warranties of accuracy, completeness, timeliness, fitness for a particular purpose, or non-infringement. Bill information may change after it is fetched, hearings may be rescheduled or cancelled, and app features may be unavailable or contain errors. Do not rely on the app as your only source for a deadline, hearing, or vote — verify at <a href="https://leg.wa.gov/">leg.wa.gov</a>.</p>
+    <p>To the fullest extent permitted by law, Glenn and Olympia Bill Beacon will not be liable for indirect, incidental, special, consequential, or punitive damages, or for any loss arising from your use of or inability to use the app, from bill information or hearing guidance in the app, from comments posted by members, or from messages or testimony you choose to submit to the Legislature. Nothing in these terms limits liability that cannot be limited by law.</p>
+    <p>You agree to be responsible for claims arising from your comments or your violation of these terms, to the extent permitted by law.</p>
+  </section>
+
+  <section aria-labelledby="general">
+    <h2 id="general">General terms</h2>
+    <ul>
+      <li><strong>Governing law.</strong> These terms are governed by the laws of the State of Washington, without regard to conflict-of-laws rules.</li>
+      <li><strong>Changes.</strong> We may update these terms and will revise the date at the top of this page. Material changes will be announced in the app, and posting may require accepting the current version. Continuing to use the app after a change takes effect means you accept the updated terms.</li>
+      <li><strong>Severability.</strong> If any part of these terms is held unenforceable, the rest remains in effect.</li>
+      <li><strong>No waiver.</strong> Not enforcing a provision once does not waive the right to enforce it later.</li>
+      <li><strong>Entire agreement.</strong> These terms and the <a href="/privacy/">Privacy Policy</a> are the entire agreement between you and Olympia Bill Beacon about the app.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <p>Questions about these terms or a moderation appeal: <a href="mailto:contact@olympiabillbeacon.com">contact@olympiabillbeacon.com</a>. </p>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <nav aria-label="Legal pages">
+      <ul>
+        <li><a href="/privacy/">Privacy Policy</a></li>
+        <li><a href="/terms/" aria-current="page">Terms &amp; Community Rules</a></li>
+        <li><a href="/delete-account/">Delete Your Account</a></li>
+      </ul>
+    </nav>
+    <p>Olympia Bill Beacon — an unofficial Washington bill tracker. Not affiliated with the Washington State Legislature. Verify bill information at <a href="https://leg.wa.gov/">leg.wa.gov</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
